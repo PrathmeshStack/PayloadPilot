@@ -212,8 +212,14 @@ A live request from the API tester to a public endpoint, and manual UI testing, 
 ## AI development experience: Code0
 
 I used the [Code0 VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) during development.
-
-_Add two or three sentences on your overall experience: what Code0 did well and where you had to correct it._
+I used the Code0 VS Code extension to assist with understanding the application, developing features and debugging during this project.
+I reviewed and tested its suggestions before using them, correcting anything that did not match the project's requirements.
 
 ### Tasks where I used Code0
+
+| # | Activity | How Code0 helped | What I verified myself | Final outcome |
+|---|---|---|---|---|
+| 1 | Debugging the API tester status colour | Traced the mismatch between `statusCode` and `status` | Sent successful and failing requests and checked the colour | Status colour matches the response |
+| 2 | Improving API error handling | Suggested handling for validation, ID and schema errors | Sent invalid requests and checked status codes and messages | Invalid input returns 400 instead of 500 |
+| 3 | Testing core logic | Drafted tests for schema generation, validation and comparison | Ran the tests and checked the expected results | Core functions have automated tests |
 
