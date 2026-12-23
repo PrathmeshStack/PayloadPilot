@@ -1,0 +1,26 @@
+{
+  "name": "payloadpilot-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "axios": "^1.7.9",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.3.1",
+    "ipaddr.js": "^2.2.0",
+    "json-schema-to-typescript": "^15.0.4",
+    "jsondiffpatch": "^0.6.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.24.15",
+    "morgan": "^1.12.1"
+  }
+}
