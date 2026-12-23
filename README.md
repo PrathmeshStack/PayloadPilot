@@ -204,12 +204,10 @@ A live request from the API tester to a public endpoint, and manual UI testing, 
 ![JSON validator](https://github.com/PrathmeshStack/PayloadPilot/blob/main/image/Screenshot%202026-12-23%20223101.png?raw=true)
 
 ### Payload comparator
-![Payload comparator](docs/screenshots/compare.png)
+![Payload comparator](https://github.com/PrathmeshStack/PayloadPilot/blob/main/image/Screenshot%202026-12-23%20223143.png?raw=true)
 
 ### API tester
-![API tester](docs/screenshots/api-tester.png)
-
-**Demo video:** _add link_
+![API tester](https://github.com/PrathmeshStack/PayloadPilot/blob/main/image/Screenshot%202026-12-23%20223206.png?raw=true)
 
 ## AI development experience: Code0
 
