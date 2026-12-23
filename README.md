@@ -192,7 +192,7 @@ A live request from the API tester to a public endpoint, and manual UI testing, 
 ## Screenshots
 
 ### Sign in
-![Sign in]((https://github.com/PrathmeshStack/PayloadPilot/blob/main/image/Screenshot%202026-12-23%20222913.png?raw=true))
+![Sign in](https://github.com/PrathmeshStack/PayloadPilot/blob/main/image/Screenshot%202026-12-23%20222913.png?raw=true)
 
 ### Dashboard
 ![Dashboard](docs/screenshots/dashboard.png)
