@@ -1,0 +1,1 @@
+import Editor from '@monaco-editor/react';export default function JsonEditor({value,onChange,height=350,language='json'}){return <div className="editor"><Editor height={height} language={language} theme="vs-dark" value={value} onChange={v=>onChange(v||'')} options={{minimap:{enabled:false},fontSize:13,wordWrap:'on',automaticLayout:true,tabSize:2}}/></div>;}
